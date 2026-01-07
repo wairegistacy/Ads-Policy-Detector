@@ -1,0 +1,19 @@
+# Core python/data: feature handling, metrics, data pipeline
+numpy>=2.0
+pandas>=2.2
+# ML
+scikit-learn>=1.5 # baseline classifiers, calibration, evaluation
+joblib>=1.4 # model persistence
+# NLP/Data
+datasets>=2.18 # reproducible, real public datasets
+regex>=2024.5 # robust text preprocessing
+#Evaluation / Analysis: confusion matrices, calibration curves, error plots
+matplotlib>=3.0
+seaborn>=0.13
+# Explainability
+shap>=0.45
+#App /demo
+streamlit>=1.37
+#Utilities
+pyyaml>=6.0
+tqdm>=4.56

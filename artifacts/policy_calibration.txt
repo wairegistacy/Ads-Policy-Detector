@@ -1,0 +1,5 @@
+T=0.7
+tau_approve=0.5675
+tau_disapprove=0.8925000000000001
+approve_target_precision=0.99
+disapprove_target_precision=0.95
